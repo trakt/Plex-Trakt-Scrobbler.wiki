@@ -14,6 +14,12 @@
 /usr/local/plexdata/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
 ```
 
+#### FREENAS
+
+```
+${JAIL_ROOT}/var/db/plexdata/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
+```
+
 #### macOS
 
 ```
