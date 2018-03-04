@@ -45,15 +45,9 @@
 
 5. Open the WebTools interface at `http://<System IP>:33400` or `http://<System IP>:33443` and login with your Plex.tv account
 
-    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/login.png)
+6. Open the "Unsupported AppStore" module by licking UAS under tools on the left navigation.
 
-6. Open the "Unsupported AppStore" module:
-
-    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/uas.png)
-
-7. Find the "Trakt.tv" plugin listed under "Application", and click "Install":
-
-    ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/install.png)
+7. Enter the Github url for Trakt plugin ("https://github.com/trakt/Plex-Trakt-Scrobbler") in the box labeled "Manual installation URL" and click the "Manual Installation" button. The Gear icon will spin for a while and when it stops it should appear if you click "Installed #" on the right side.
 
 8. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
 
