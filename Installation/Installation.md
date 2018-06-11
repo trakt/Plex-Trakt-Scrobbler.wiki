@@ -361,4 +361,4 @@
 | My Cloud Mirror Gen2                     | ARMv7 (armada385)       | :grey_question:    | &nbsp;                                                |
 | My Cloud Pro PR2100                      | x86 (pentium-n3710)     | :white_check_mark: | &nbsp;                                                |
 | My Cloud Pro PR4100                      | x86 (pentium-n3710)     | :white_check_mark: | &nbsp;                                                |
-| My Passport Wireless Pro                 | ARMv7 (RTD1195)         | :white_check_mark:    | Plugin folder location is /usr/local/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/";                                                |
+| My Passport Wireless Pro                 | ARMv7 (RTD1195)         | :white_check_mark:    | Plugin folder location is /usr/local/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/;                                                |
