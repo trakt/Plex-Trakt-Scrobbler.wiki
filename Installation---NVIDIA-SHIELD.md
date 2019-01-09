@@ -8,6 +8,7 @@
 
 ## Requirements
  - NVIDIA SHIELD *(with root access)*
+   - The instructions say to use su, but if you install the rooted image from Nvidia's developper portal you can use `adb root` to change `adb shell` into a root shell. If you choose to go down that path, you will not be able to use su to specify the user and context, so you have to use `chcon -R -v u:object_r:app_data_file:s0:c512,c768 WebTools.bundle/` after coping the folder into it's location to change the context, and `chown -R u0_a71:u0_a71 WebTools.bundle/` to change the owner. You should also use chmod to configure the file permissions to be less open. Note that "u:object_r:app_data_file:s0:c512,c768" is different from the one listed in these instructions, I copied it from the one shown on `ls -Z Services.bundle/` from the Plugins folder.
  - Network share *(used to copy the plugin onto the device)*
 
 ## Installation
