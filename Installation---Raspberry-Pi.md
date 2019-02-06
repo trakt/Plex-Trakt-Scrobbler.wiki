@@ -57,11 +57,11 @@
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/install.png)
 
-8. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
+8. The "Trakt.tv" plugin should appear at `Plex/Web -> Plugins` in about one minute. *(but can vary depending on the speed of your system)*
 
     *If the plugin doesn't appear after waiting a few minutes: the plugin may not be installed correctly, or has crashed on startup. Please post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues) with the latest plugin [log file](https://github.com/trakt/Plex-Trakt-Scrobbler/wiki/Log-files) for support.*
 
-9. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
+9. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Plugins`:
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
@@ -117,11 +117,11 @@
         sudo initctl restart plexmediaserver
         ```
 
-5. The "Trakt.tv" plugin should appear at `Plex/Web -> Channels` in about one minute. *(but can vary depending on the speed of your system)*
+5. The "Trakt.tv" plugin should appear at `Plex/Web -> Plugins` in about one minute. *(but can vary depending on the speed of your system)*
 
     *If the plugin doesn't appear after waiting a few minutes: the plugin may not be installed correctly, or has crashed on startup. Please post an issue [here](https://github.com/trakt/Plex-Trakt-Scrobbler/issues) with the latest plugin [log file](https://github.com/trakt/Plex-Trakt-Scrobbler/wiki/Log-files) for support.*
 
-6. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Channels`:
+6. Configure the plugin by clicking on the plugin settings button at `Plex/Web -> Plugins`:
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/PlexWeb/settings.png)
 
