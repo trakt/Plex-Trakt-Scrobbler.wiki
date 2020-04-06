@@ -23,7 +23,7 @@ ${JAIL_ROOT}/var/db/plexdata/Plex Media Server/Logs/PMS Plugin Logs/com.plexapp.
 #### macOS
 
 ```
-~/Library/Logs/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
+~/Library/Logs/Plex Media Server/PMS Plugin Logs/com.plexapp.plugins.trakttv.log
 ```
 
 #### Windows
