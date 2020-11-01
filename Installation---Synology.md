@@ -74,7 +74,7 @@
 
 4. Restart Plex Media Server
 
-5. Open the WebTools interface at `http://<Synology IP>:33400` or `http://<Synology IP>:33443` and login with your Plex.tv account
+5. Open the WebTools interface at `http://<Synology IP>:33400` or `https://<Synology IP>:33443` and login with your Plex.tv account
 
     ![](https://raw.githubusercontent.com/wiki/fuzeman/Plex-Trakt-Scrobbler/Installation/_assets/WebTools/login.png)
 
